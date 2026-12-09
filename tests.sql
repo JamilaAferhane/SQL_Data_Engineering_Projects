@@ -1,6 +1,3 @@
-select 33 from hi;
-select 'jamila ' ;
-
 SELECT *
 
 FROM information_schema.information_schema_catalog_name;
